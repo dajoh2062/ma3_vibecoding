@@ -127,7 +127,7 @@ Travel rules can change frequently and may have additional requirements not cove
 ## Project Structure
 
 ```
-ma3_vibecoding/
+ma3_travelapplication
 ├── backend/
 │   ├── src/
 │   │   └── main/
